@@ -6,7 +6,7 @@
     };
 
     users.users.root.openssh.authorizedKeys.keys = [
-      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOqVpl7w1HPMm5GPqTAMXKbBdPEiRZzMPqHwWI9EtoyT" # Bootstrap key
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMgObllVrCRrRqDr4aYEowxJ+g8bGBn4YY9ePwwKi9BZ" # Bootstrap key
     ];
   };
 }
